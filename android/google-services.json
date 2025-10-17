@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "500843682993",
+    "project_id": "mollyapp-43925",
+    "storage_bucket": "mollyapp-43925.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:500843682993:android:c59b6cf108ffe877edd690",
+        "android_client_info": {
+          "package_name": "com.example.w12"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDT4rf0hZvJL0GM2QPktS7RGtcv3wsXndQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
